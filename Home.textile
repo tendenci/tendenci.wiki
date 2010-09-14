@@ -1,5 +1,5 @@
-Tendenc 5.0
+hn. Tendenci 5.0
 
-Hn. Downloads
+hn. Downloads
 "Swfupload":https://github.com/downloads/schipul/Tendenci-5.0/swfupload.zip
 "Tinymce":https://github.com/downloads/schipul/Tendenci-5.0/tinymce.zip
