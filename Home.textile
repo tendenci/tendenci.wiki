@@ -1,1 +1,5 @@
-Welcome to the Tendenci-5.0 wiki!
+Tendenc 5.0
+
+Hn. Downloads
+"Swfupload":https://github.com/downloads/schipul/Tendenci-5.0/swfupload.zip
+"Tinymce":https://github.com/downloads/schipul/Tendenci-5.0/tinymce.zip
