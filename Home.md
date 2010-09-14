@@ -1,0 +1,1 @@
+Welcome to the Tendenci-5.0 wiki!
