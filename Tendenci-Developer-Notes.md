@@ -1,0 +1,1 @@
+Module specific notes and knowledge sharing on some of the logic behind Tendenci. Trying to document 14 going on 15 years of work and why some of the reflexes work the way they do. - EGS
